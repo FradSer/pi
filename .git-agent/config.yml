@@ -1,0 +1,11 @@
+scopes:
+    - name: agent
+      description: core coding agent logic, harnesses, and tools in packages/agent/; does not cover AI provider integration
+    - name: ai
+      description: LLM providers, model catalogs, and API authentication logic in packages/ai/; does not cover agent-loop logic
+    - name: scripts
+      description: automation and build-related utility scripts in scripts/; does not cover project source code
+    - name: github
+      description: CI/CD workflows, issue templates, and repository automation in .github/; does not cover application code
+    - name: pi
+      description: extensions, prompt templates, and skill definitions in .pi/; does not cover core agent or ai packages
